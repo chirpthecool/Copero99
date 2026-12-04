@@ -1,0 +1,205 @@
+AIA|ENG|Ewan Gunter
+ALB|ITA|Rolando Maran
+ALG|ALG|Brahim Hemdani
+AND|AND|Koldo Álvarez
+ANG|SEN|Aliou Cissé
+ARG|ARG|Lionel Scaloni
+ARM|ARM|Yegishe Melikyan
+ARU|ARU|Marvic Bermúdez
+ASA|ESP|Diego Gómez
+ATG|MEX|Jacques Passy
+AUS|AUS|Tony Popovic
+AUT|GER|Ralf Rangnick
+AZE|AZE|Aykhan Abbasov
+BAH|ENG|Gifton Noel-Williams
+BAN|USA|Thomas Dooley
+BDI|BEL|Patrick Sangwa
+BEL|NED|Mark van Bommel
+BEN|GER|Gernot Rohr
+BER|BER|John Barry Nusum
+BFA|COM|Amir Abdou
+BHR|ESP|Félix Sánchez
+BHU|AUS|Gary Phillips
+BIH|BIH|Sergej Barbarez
+BLR|BLR|Viktor Goncharenko
+BLZ|PER|Martín Dall'Orso
+BOL|BOL|Óscar Villegas
+BOT|BOT|Thaloba Nthaga
+BRA|ITA|Carlo Ancelotti
+BRB|BRB|Kent Hall
+BRU|BRU|Ali Mustafa
+BUL|BUL|Atanas Ribarski
+CAM|JPN|Koji Gyotoku
+CAN|USA|Jesse Marsch
+CAY|CAY|Colin Rowe
+CGO|FRA|Claude Le Roy
+CHA|SUI|Raoul Savoy
+CHI|CHI|Nicolás Córdova
+CHN|CHN|Shao Jiayi
+CIV|FRA|Hervé Renard
+CMR|CMR|David Pagou
+COD|FRA|Sébastien Desabre
+COK|NZL|Rhys Ruka
+COL|ARG|Néstor Lorenzo
+COM|FRA|Hubert Velud
+CPV|CPV|Humberto Bettencourt
+CRC|CRC|Bryan Ruiz
+CRO|CRO|Slaven Bilić
+CTA|CTA|Eloge Enza Yamissi
+CUB|CUB|Pedro Pereira
+CUW|NED|Dick Advocaat
+CYP|GRE|Akis Mantzios
+CZE|ESP|Santi Denia
+DEN|DEN|Brian Riemer
+DJI|DJI|Mohamed Meraneh Hassan
+DMA|SCO|Kurt Herd
+DOM|ARG|Marcelo Neveleff
+ECU|ARG|Marcelo Gallardo
+EGY|EGY|Hossam Hassan
+ENG|GER|Thomas Tuchel
+EQG|ITA|Vincenzo Alberto Annese
+ERI|EGY|Hesham Yakan
+ESP|ESP|Luis de la Fuente
+EST|EST|Jürgen Henn
+ETH|ETH|Yohannes Sahle
+FIN|DEN|Jacob Friis
+FRA|FRA|Zinedine Zidane
+FRO|FRO|Eyðun Klakstein
+GAB|FRA|Sébastien Migné
+GAM|NIR|Johnny McKinstry
+GEO|GEO|Ramaz Svanadze
+GER|GER|Jürgen Klopp
+GHA|SWE|Kim Björkegren
+GIB|GIB|Scott Wiseman
+GNB|GNB|Emiliano Té
+GRE|SRB|Ivan Jovanović
+GRN|TRI|Stern John
+GUA|MEX|Luis Fernando Tena
+GUI|POR|Paulo Duarte
+GUM|GUM|Ross Awa
+GUY|CAN|Marco Bonofiglio
+HAI|ESP|David Badía
+HKG|ESP|Roberto Losada
+HON|ESP|José Francisco Molina
+HUN|ITA|Marco Rossi
+IDN|ENG|John Herdman
+IND|IND|Khalid Jamil
+IRL|ISL|Heimir Hallgrímsson
+IRN|IRN|Amir Ghalenoei
+IRQ|AUS|Graham Arnold
+ISL|ISL|Arnar Gunnlaugsson
+ISR|ISR|Ran Ben Shimon
+ITA|ITA|Roberto Mancini
+JAM|JAM|Rudolph Speid
+JOR|MAR|Ezzaki Badou
+JPN|JPN|Hajime Moriyasu
+KAZ|NED|John van 't Schip
+KEN|RSA|Benni McCarthy
+KGZ|KGZ|Urmat Abdukaimov
+KOR|ESP|Robert Moreno
+KOS|GER|Franco Foda
+KSA|GRE|Georgios Donis
+KUW|POR|Hélio Sousa
+LAO|SRB|Vladica Grujic
+LBN|ALG|Madjid Bougherra
+LBR|BEL|Mohammed Adil Erradi
+LBY|SEN|Youssoupha Dabo
+LCA|TRI|Rajesh Latchoo
+LES|LES|Bob Mafoso
+LIE|GER|Konrad Fünfstück
+LTU|LTU|Mindaugas Čepas
+LUX|LUX|Jeff Strasser
+LVA|ITA|Paolo Nicolato
+MAC|MAC|Emmanuel Noruega
+MAD|FRA|Corentin Martins
+MAR|MAR|Mohamed Ouahbi
+MAS|MAS|Tan Cheng Hoe
+MDA|MDA|Lilian Popescu
+MDV|HUN|István Urbányi
+MEX|MEX|Rafael Márquez
+MKD|MKD|Goce Sedloski
+MLI|POR|Anthony da Silva
+MLT|ITA|Emilio De Leo
+MNE|MNE|Mirko Vučinić
+MNG|SMR|Marco Ragini
+MOZ|MOZ|Chiquinho Conde
+MRI|POR|Rui Pedro
+MSR|ESP|Gabriel Calderón
+MTN|ESP|Aritz López Garai
+MWI|ZIM|Kalisto Pasuwa
+MYA|NOR|Joern Andersen
+NAM|NAM|Collin Benjamin
+NCA|ARG|Juan Cruz Real
+NCL|TAH|Félix Tagawa
+NED|ESP|Xavi Hernández
+NGA|MLI|Éric Chelle
+NIG|ALG|Nabil Neghiz
+NIR|NIR|Michael O'Neill
+NOR|NOR|Ståle Solbakken
+NZL|ENG|Darren Bazeley
+OMA|MAR|Tarik Sektioui
+PAK|PER|Nolberto Solano
+PAN|ESP|Thomas Christiansen
+PAR|ARG|Gustavo Alfaro
+PER|BRA|Mano Menezes
+PHI|ESP|Carles Cuadrat
+PLE|PLE|Ihab Abu Jazar
+POL|POL|Jan Urban
+POR|POR|Jorge Jesus
+PRK|PRK|Sin Yong-nam
+PUR|USA|Jay Mims
+QAT|ESP|Julen Lopetegui
+ROU|ROU|Gheorghe Hagi
+RSA|RSA|Pitso Mosimane
+RUS|RUS|Valery Karpin
+RWA|ENG|Stephen Constantine
+SAM|NZL|Jess Ibrom
+SCO|BEL|Sébastien Pocognoli
+SDN|GHA|James Kwesi Appiah
+SEN|FRA|Patrick Vieira
+SEY|SEY|Vivian Bothe
+SIN|SIN|Gavin Lee
+SKN|BRA|Marcelo Serrano
+SLE|FRA|Didier Gomes Da Rosa
+SLV|COL|Hernán Darío Gómez
+SMR|ITA|Roberto Cevoli
+SOL|ENG|Ben Cahn
+SOM|SOM|Yusuf Ali Nur
+SRB|SRB|Veljko Paunović
+SRI|KUW|Abdullah Al Mutairi
+SSD|COD|Christian Nsengi-Biembe
+STP|POR|Ricardo Monsanto
+SUI|SUI|Murat Yakin
+SUR|NED|Henk Fraser
+SVK|SVK|Vladimír Weiss
+SVN|SVN|Boštjan Cesar
+SWE|ENG|Graham Potter
+SWZ|SWZ|Dominic Kunene
+SYR|ESP|José Lana
+TAH|FRA|Joël Fréchet
+TAN|ARG|Miguel Ángel Gamondi
+THA|ENG|Anthony Hudson
+TJK|MKD|Igor Angelovski
+TKM|TKM|Rovshen Meredov
+TLS|POR|Zé Pedro
+TOG|FRA|Patrice Neveu
+TPE|AUS|Matt Ross
+TRI|TRI|Derek King
+TUN|TUN|Mouin Chaâbani
+TUR|TUR|Sergen Yalçın
+UAE|CRO|Zlatko Dalić
+UGA|BEL|Paul Put
+UKR|ITA|Andrea Maldera
+URU|URU|Diego Forlán
+USA|ARG|Mauricio Pochettino
+UZB|ITA|Fabio Cannavaro
+VAN|VAN|Richard Iwai
+VEN|VEN|Oswaldo Vizcarrondo
+VGB|ESP|David Pérez
+VIE|KOR|Kim Sang-sik
+VIN|CAN|Michael Findlay
+VIR|VIR|Terrence Jones
+WAL|WAL|Craig Bellamy
+YEM|ALG|Noureddine Ould Ali
+ZAM|ZAM|George Lwandamina
+ZIM|ESP|Ramón Catalá
