@@ -1,0 +1,114 @@
+/* The Wikipedia theme (1.3.0) for the whole page: Copero's screens and the script's own boxes in Wikipedia's Vector 2022
+   look, while the theme is picked. setLook (36) adds this CSS and html[data-c99-theme=wikipedia], and takes both away
+   when another theme is picked. Colours are Wikipedia's day and night palettes (Codex), written as Copero's own HSL
+   variables, so everything built on them follows; the rules after the variables handle what is drawn with fixed values.
+   This file sits inside a JS template literal: no backslashes, backticks or dollar-brace in it */
+html[data-c99-theme=wikipedia]:not(.dark) {
+    --background: 0 0% 100%; --foreground: 210 3% 13%; --card: 0 0% 100%; --card-foreground: 210 3% 13%;
+    --surface: 210 17% 98%; --surface-foreground: 210 3% 13%; --popover: 0 0% 100%; --popover-foreground: 210 3% 13%;
+    --primary: 210 3% 13%; --primary-foreground: 0 0% 100%; --secondary: 210 17% 98%; --secondary-foreground: 207 5% 35%;
+    --muted: 210 17% 98%; --muted-foreground: 207 5% 35%; --accent: 220 17% 93%; --accent-foreground: 210 3% 13%;
+    --selected: 220 17% 93%; --selected-foreground: 210 3% 13%; --border: 213 9% 80%; --input: 212 9% 66%; --ring: 220 60% 50%;
+    --wl-link: #36c; --wl-visited: #6a60b0; --wl-new: #bf3c2c; --wl-frame: #a2a9b1; --wl-head: #eaecf0; --wl-box: #f8f9fa;
+    --wl-button: #f8f9fa; --wl-button-hover: #fff; --wl-progressive: #36c; --wl-progressive-hover: #447ff5; --wl-on-progressive: #fff;
+    --wl-backdrop: rgb(255 255 255 / 0.65);
+}
+html[data-c99-theme=wikipedia].dark {
+    --background: 210 20% 8%; --foreground: 220 17% 93%; --card: 210 20% 8%; --card-foreground: 220 17% 93%;
+    --surface: 210 3% 13%; --surface-foreground: 220 17% 93%; --popover: 210 3% 13%; --popover-foreground: 220 17% 93%;
+    --primary: 220 17% 93%; --primary-foreground: 210 20% 8%; --secondary: 210 3% 13%; --secondary-foreground: 212 9% 66%;
+    --muted: 210 3% 13%; --muted-foreground: 212 9% 66%; --accent: 220 7% 16%; --accent-foreground: 220 17% 93%;
+    --selected: 220 7% 16%; --selected-foreground: 220 17% 93%; --border: 207 5% 35%; --input: 213 5% 47%; --ring: 223 68% 72%;
+    --wl-link: #88a3e8; --wl-visited: #a799cd; --wl-new: #fd7865; --wl-frame: #72777d; --wl-head: #27292d; --wl-box: #202122;
+    --wl-button: #27292d; --wl-button-hover: #404244; --wl-progressive: #6485d1; --wl-progressive-hover: #88a3e8; --wl-on-progressive: #101418;
+    --wl-backdrop: rgb(0 0 0 / 0.65);
+}
+/* Square corners (Wikipedia's 2px), its system fonts: sans-serif text, serif titles */
+html[data-c99-theme=wikipedia] {
+    --radius: 2px; --radius-sm: 2px; --radius-md: 2px; --radius-lg: 2px; --radius-xl: 2px; --radius-2xl: 2px; --radius-3xl: 2px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
+    --font-poppins: var(--font-sans); --font-oxanium: var(--font-sans); --font-sofia-sans-condensed: var(--font-sans);
+    --wl-serif: "Linux Libertine", Georgia, Times, "Source Serif 4", serif;
+}
+html[data-c99-theme=wikipedia] body { font-family: var(--font-sans); }
+html[data-c99-theme=wikipedia] :is(h1, h2):not(.c99-wiki *):not(a *),
+html[data-c99-theme=wikipedia] #copero99-modal .box > h4,
+html[data-c99-theme=wikipedia] #copero99-menu .title,
+html[data-c99-theme=wikipedia] .c99-world-head > b { font-family: var(--wl-serif); font-weight: 400; letter-spacing: normal; }
+html[data-c99-theme=wikipedia] #copero99-modal .box > h4 { padding-bottom: 0.17em; border-bottom: 1px solid var(--wl-frame); font-size: 1.5em; line-height: 1.375; }
+html[data-c99-theme=wikipedia] #copero99-menu .title { font-size: 1.35em; }
+html[data-c99-theme=wikipedia] .c99-world-head > b { font-size: 1.25em; }
+/* Links: blue, purple once visited (the logos stay as they are) */
+html[data-c99-theme=wikipedia] a[href]:not([aria-label]):not(.c99-wiki a) { color: var(--wl-link); }
+html[data-c99-theme=wikipedia] a[href]:not([aria-label]):not(.c99-wiki a):visited { color: var(--wl-visited); }
+html[data-c99-theme=wikipedia] a[href]:not([aria-label]):not(.c99-wiki a):hover { text-decoration: underline; }
+/* The site's "Log in" and "Create account" are plain links, as on Wikipedia */
+html[data-c99-theme=wikipedia] header a[href]:not([aria-label]) { border-color: transparent; background: none; }
+/* No drop shadows, glows or frosted glass on the page (focus rings stay); Wikipedia's windows keep one soft shadow */
+html[data-c99-theme=wikipedia] *:not(.c99-wiki *) { --tw-shadow: 0 0 #0000 !important; }
+html[data-c99-theme=wikipedia] [class*="backdrop-blur"] { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+/* Buttons: Wikipedia's (Codex) grey button, and its blue one for the main action */
+html[data-c99-theme=wikipedia] .bg-primary:not(.c99-wiki *) { background-color: var(--wl-progressive); color: var(--wl-on-progressive); }
+html[data-c99-theme=wikipedia] :is(button, a)[class*="active:translate-y"]:not(header *) { border-radius: 2px; font-weight: 700; }
+html[data-c99-theme=wikipedia] :is(button, a)[class*="active:translate-y"].border:not(header *) { border-color: var(--wl-frame); background-color: var(--wl-button); }
+html[data-c99-theme=wikipedia] :is(button, a)[class*="active:translate-y"].border:not(header *):hover { background-color: var(--wl-button-hover); }
+html[data-c99-theme=wikipedia] :is(#copero99-menu, #copero99-modal) .btn { border-color: var(--wl-frame); border-radius: 2px; background: var(--wl-button); color: hsl(var(--foreground)); font-weight: 700; }
+html[data-c99-theme=wikipedia] :is(#copero99-menu, #copero99-modal) .btn:hover { background: var(--wl-button-hover); }
+html[data-c99-theme=wikipedia] :is(#copero99-menu, #copero99-modal) .btn.primary { border-color: var(--wl-progressive); background: var(--wl-progressive); color: var(--wl-on-progressive); }
+html[data-c99-theme=wikipedia] :is(#copero99-menu, #copero99-modal) .btn.primary:hover { border-color: var(--wl-progressive-hover); background: var(--wl-progressive-hover); opacity: 1; }
+/* The panel: a box with Wikipedia's frame, and its tabs drawn like the article's Read / Edit tabs */
+html[data-c99-theme=wikipedia] #copero99-menu { border-color: var(--wl-frame); }
+html[data-c99-theme=wikipedia] #copero99-menu .tabs { gap: 0 16px; border-bottom: 1px solid var(--c99-line); }
+html[data-c99-theme=wikipedia] #copero99-menu .tabs button { margin-bottom: -1px; padding: 6px 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--wl-link); font-weight: 400; }
+html[data-c99-theme=wikipedia] #copero99-menu .tabs button:hover { color: var(--wl-link); text-decoration: underline; }
+html[data-c99-theme=wikipedia] #copero99-menu .tabs button.active { border-bottom-color: hsl(var(--foreground)); background: none; color: hsl(var(--foreground)); }
+html[data-c99-theme=wikipedia] #copero99-menu .tabs svg { display: none; }
+html[data-c99-theme=wikipedia] #copero99-menu .panel-crest,
+html[data-c99-theme=wikipedia] #copero99-menu .box::before,
+html[data-c99-theme=wikipedia] #copero99-menu .logo-tile::after { display: none; }
+/* The header's tiles: a plain icon and a quiet close button */
+html[data-c99-theme=wikipedia] #copero99-menu :is(.logo-tile, .close-tile) { border: 0; background: none; box-shadow: none; color: hsl(var(--foreground)); }
+html[data-c99-theme=wikipedia] #copero99-menu .close-tile:hover { background: var(--wl-head); filter: none; transform: none; }
+/* The launchers in the card's pill row and the floating button: flat framed icons, no gloss */
+html[data-c99-theme=wikipedia] :is(.c99-gem, .c99-gem.c99-gold, .c99-gem.c99-red, .c99-gem.c99-globe, #copero99-fab .c99-gem) { border: 1px solid var(--wl-frame); border-radius: 2px; background: var(--wl-box); box-shadow: none; color: hsl(var(--foreground)); }
+html[data-c99-theme=wikipedia] .c99-gem::after { display: none; }
+html[data-c99-theme=wikipedia] .c99-gem svg { filter: none; }
+/* Tabs inside windows (a season's ages, the history views): the same Read / Edit tabs */
+html[data-c99-theme=wikipedia] .c99-sheet-tabs { gap: 0 16px; border-bottom: 1px solid var(--c99-line); }
+html[data-c99-theme=wikipedia] #copero99-modal .c99-sheet-tabs button { margin-bottom: -1px; padding: 6px 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--wl-link); font-size: 14px; font-weight: 400; }
+html[data-c99-theme=wikipedia] #copero99-modal .c99-sheet-tabs button:hover { text-decoration: underline; }
+html[data-c99-theme=wikipedia] #copero99-modal .c99-sheet-tabs button.active { border-bottom-color: hsl(var(--foreground)); background: none; color: hsl(var(--foreground)); }
+/* The site's pill-shaped links (the footer's X and Instagram) */
+html[data-c99-theme=wikipedia] :is(header, footer) a[href].rounded-full { border-radius: 2px; }
+/* Windows: Wikipedia's dialog (a pale veil, a framed box, one soft shadow) */
+html[data-c99-theme=wikipedia] #copero99-modal { background: var(--wl-backdrop); -webkit-backdrop-filter: none; backdrop-filter: none; }
+html[data-c99-theme=wikipedia] #copero99-modal .box { border: 1px solid var(--wl-frame); box-shadow: 0 20px 48px 0 rgb(0 0 0 / 0.2); }
+html[data-c99-theme=wikipedia] :is(#copero99-modal, #copero99-menu) :is(input, select, textarea) { border-color: var(--wl-frame); border-radius: 2px; }
+/* Tooltips and pop-ups: Wikipedia's popover */
+html[data-c99-theme=wikipedia] .c99-tip { border-color: var(--wl-frame); border-radius: 2px; background: hsl(var(--popover)); box-shadow: 0 4px 8px rgb(0 0 0 / 0.15); }
+html[data-c99-theme=wikipedia] .c99-tip::before { border-color: var(--wl-frame); }
+html[data-c99-theme=wikipedia] #copero99-toasts .toast { border-color: var(--wl-frame); box-shadow: 0 4px 8px rgb(0 0 0 / 0.15); }
+/* Competition cards: plain framed boxes, like an infobox, with no broadcast art */
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th { --c99-text: hsl(var(--foreground)); --c99-muted: hsl(var(--muted-foreground)); --c99-line: hsl(var(--border)); --c99-card-hover: hsl(var(--selected)); border-color: var(--wl-frame); background: var(--wl-box); filter: none; }
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th::before,
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th::after { display: none; }
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th .c99-comp-name { text-shadow: none; }
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th.c99-skip { opacity: 0.6; }
+html[data-c99-theme=wikipedia] .c99-world .c99-comp.c99-th.c99-link:hover { background: var(--wl-head); }
+html[data-c99-theme=wikipedia]:not(.dark) .c99-world .c99-comp.c99-th .c99-focus { color: #a66200; }
+html[data-c99-theme=wikipedia]:not(.dark) .c99-world .c99-comp.c99-th .c99-focus.c99-surprise { color: #177860; }
+html[data-c99-theme=wikipedia]:not(.dark) .c99-world .c99-comp.c99-th .c99-focus.c99-elite { color: #a66200; }
+html[data-c99-theme=wikipedia]:not(.dark) .c99-world .c99-comp.c99-th .c99-focus.c99-carried { color: #36c; }
+html[data-c99-theme=wikipedia]:not(.dark) .c99-world .c99-comp.c99-th .c99-focus.c99-crisis { color: #d73333; }
+/* The script's rounded boxes get Wikipedia's 2px corners (round dots and pills stay round).
+   shortcut: a list of panel.css's rounded boxes; a new one stays rounded until it is added here */
+html[data-c99-theme=wikipedia] :is(#copero99-menu.floating, #copero99-modal .box, .c99-chart-below, .c99-world, .c99-tip,
+    #copero99-menu :is(.close-tile, .settings-pop, .pop-item, .pop-icon, .logo-tile, .chart, .row, details.fold, .field, .big-btn, .lock-row, .lock-result,
+        .lock-editor, .mode-badge, .boost-card, .boost-seal, .boost-tiles div, .boost-notes li, .pick-card, .hof-check, .hof-record, .hof-row, .late-card, .ovr),
+    #copero99-toasts :is(.toast, .toast-icon, .toast-close),
+    .c99-world :is(.rep-row, .c99-world-moves .world-news li, .c99-comp, .c99-res.c99-standing),
+    #copero99-modal :is(.look-pick, .ovr, .rewind-pick select, .hofc-top, .pill, .hofc-trophy, .hofc-rarity, .hofc-club, .hofc-clubcard,
+        .hofc-clubcard-stats, .hofc-seasons td, .age-box, .win-name, textarea),
+    .c99-flip-way, .c99-table-box .c99-res.c99-standing, .c99-place-chart, .c99-club-field, .c99-club-clear, .c99-club-list, .c99-club-option, .c99-record,
+    .c99-lt-pickbtn, .c99-lt-menu, .c99-lt-option, .c99-lt-body .c99-lt-row, .c99-lt-pos, .c99-sheet-hero, .c99-vote, .c99-vote-age) { border-radius: 2px; }
+html[data-c99-theme=wikipedia] #copero99-menu:not(.floating) { border-radius: 2px 2px 0 0; }

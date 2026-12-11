@@ -1,0 +1,196 @@
+/* ==========================================================================
+   Wikipedia theme: the end-of-career article, in Wikipedia's own look (Vector 2022: its fonts, colours, spacing).
+   Light in Copero's light mode, Wikipedia's night colours in its dark mode. Only system fonts: nothing is downloaded.
+   ========================================================================== */
+#copero99-modal .box:has(> .c99-wiki) { width: min(96vw, 84rem); max-height: 94vh; max-height: min(94svh, 64rem); }
+#copero99-modal .c99-wiki {
+    --c99w-bg: #ffffff;
+    --c99w-text: #202122;
+    --c99w-strong: #101418;
+    --c99w-link: #3366cc;
+    --c99w-visited: #6a60b0;
+    --c99w-new: #bf3c2c;
+    --c99w-border: #a2a9b1;
+    --c99w-rule: #c8ccd1;
+    --c99w-subtle: #54595d;
+    --c99w-box: #f8f9fa;
+    --c99w-th: #eaecf0;
+    --c99w-ibhead: #b0c4de;
+    --c99w-below: #2f4f4f;
+    container-type: inline-size;
+    min-height: 0;
+    overflow-y: auto;
+    border-radius: 2px;
+    background: var(--c99w-bg);
+    color: var(--c99w-text);
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.625;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+.dark #copero99-modal .c99-wiki {
+    --c99w-bg: #101418;
+    --c99w-text: #eaecf0;
+    --c99w-strong: #f8f9fa;
+    --c99w-link: #88a3e8;
+    --c99w-visited: #a799cd;
+    --c99w-new: #fd7865;
+    --c99w-border: #72777d;
+    --c99w-rule: #54595d;
+    --c99w-subtle: #a2a9b1;
+    --c99w-box: #202122;
+    --c99w-th: #27292d;
+    /* (Wikipedia's night mode leaves the infobox's section rows uncoloured) */
+    --c99w-ibhead: #27292d;
+    --c99w-below: #a2a9b1;
+    color-scheme: dark;
+}
+.c99-wiki .c99w-page { display: grid; grid-template-columns: 13.5em minmax(0, 1fr); column-gap: 1.75em; padding: 0 1.5em 1.5em; }
+.c99-wiki .c99w-main { min-width: 0; }
+
+/* Contents: the sidebar (sticky while the article scrolls), or a box in the article on narrow windows */
+.c99-wiki .c99w-toc { position: sticky; top: 0; align-self: start; max-height: 80vh; overflow-y: auto; padding: 1.5em 0 1em; font-size: 0.875em; line-height: 1.25; }
+.c99-wiki .c99w-toc-title { padding-bottom: 0.5em; margin-bottom: 0.5em; border-bottom: 1px solid var(--c99w-rule); color: var(--c99w-text); font-weight: bold; }
+.c99-wiki .c99w-toc-list, .c99-wiki .c99w-toc-list ul { margin: 0; padding: 0; list-style: none; }
+.c99-wiki .c99w-toc-list ul { padding-left: 0.875em; }
+.c99-wiki .c99w-toc-list a { display: flex; gap: 0.4em; padding: 0.375em 0; color: var(--c99w-link); text-decoration: none; word-break: break-word; }
+/* (Top) is the part in view when the article opens: Wikipedia shows it bold and black */
+.c99-wiki .c99w-toc-list > .c99w-toc-item:first-child > a { color: var(--c99w-text); font-weight: bold; }
+.c99-wiki .c99w-toc-list a:hover .c99w-toctext { text-decoration: underline; }
+.c99-wiki .c99w-tocnum { color: var(--c99w-text); }
+.c99-wiki .c99w-toc-inline { display: none; margin: 1em 0; padding: 0.4em 0.8em; border: 1px solid var(--c99w-border); background: var(--c99w-box); font-size: 0.95em; line-height: 1.4; }
+.c99-wiki .c99w-toc-inline summary { cursor: pointer; font-weight: bold; }
+.c99-wiki .c99w-toc-inline .c99w-toc-list { margin-top: 0.4em; }
+
+/* Title, the tabs under it, "From Wikipedia…" */
+.c99-wiki .c99w-header { padding-top: 0.75em; }
+.c99-wiki .c99w-h1 {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--c99w-border);
+    color: var(--c99w-strong);
+    font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif;
+    font-size: 1.8em;
+    font-weight: normal;
+    line-height: 1.375;
+    outline: none;
+}
+.c99-wiki .c99w-tabs { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: 1px; box-shadow: 0 1px var(--c99w-rule); font-size: 0.875em; }
+.c99-wiki .c99w-tabgroup { display: flex; }
+.c99-wiki .c99w-tab { display: inline-flex; align-items: center; min-height: 2.3em; margin: 0 0.6em; color: var(--c99w-link); white-space: nowrap; }
+.c99-wiki .c99w-tabgroup:first-child .c99w-tab:first-child { margin-left: 0; }
+.c99-wiki .c99w-tab.selected { color: var(--c99w-text); box-shadow: inset 0 -2px var(--c99w-text); }
+.c99-wiki .c99w-sitesub { margin: 8px 0 16px; font-size: 14px; }
+.c99-wiki .c99w-body { display: flow-root; }
+.c99-wiki .c99w-hatnote { margin-bottom: 0.5em; padding-left: 1.6em; font-style: italic; }
+
+/* Text */
+.c99-wiki p { margin: 0.5em 0 1em; }
+.c99-wiki b { font-weight: bold; }
+.c99-wiki .c99w-a, .c99-wiki a { color: var(--c99w-link); text-decoration: none; }
+.c99-wiki a:hover { text-decoration: underline; }
+/* A page already opened is purple; a page that doesn't exist is a red link (its tab too, like a missing Talk page) */
+.c99-wiki a.c99w-visited { color: var(--c99w-visited); }
+.c99-wiki a.c99w-new, .c99-wiki .c99w-tab.c99w-new { color: var(--c99w-new); }
+.c99-wiki .c99w-backline { margin: -8px 0 16px; color: var(--c99w-subtle); font-size: 14px; }
+.c99-wiki .c99w-noarticle { margin: 1em 0; padding: 0.5em 1em; border: 1px solid var(--c99w-border); background: var(--c99w-box); }
+.c99-wiki .c99w-noarticle p { margin: 0.4em 0; }
+.c99-wiki .c99w-medal-cell { white-space: nowrap; }
+.c99-wiki a:focus-visible, .c99-wiki .c99w-scroll:focus-visible, .c99-wiki summary:focus-visible { outline: 2px solid var(--c99w-link); outline-offset: 1px; }
+#copero99-modal .c99-wiki:focus-visible { outline: 2px solid var(--c99w-link); outline-offset: -2px; }
+.c99-wiki .c99w-body ul { margin: 0.3em 0 0 1.6em; padding: 0; list-style: disc; }
+.c99-wiki .c99w-body li { margin-bottom: 0.1em; }
+.c99-wiki .c99w-ref { position: static; top: auto; font-size: 80%; line-height: 1; vertical-align: super; white-space: nowrap; font-weight: normal; font-style: normal; unicode-bidi: isolate; }
+.c99-wiki abbr[title] { text-decoration: underline dotted; cursor: help; }
+
+/* Section headings: serif with a rule for sections, bold sans for their parts; the edit link is only a look */
+.c99-wiki .c99w-heading { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0; padding: 0.5em 0 0.17em; color: var(--c99w-strong); font-weight: bold; line-height: 1.6; }
+#copero99-modal .c99-wiki .c99w-heading h2, #copero99-modal .c99-wiki .c99w-heading h3, #copero99-modal .c99-wiki .c99w-heading h4 {
+    margin: 0; padding: 0; color: inherit; font: inherit; scroll-margin-top: 0.5em; outline: none;
+}
+.c99-wiki .c99w-heading2 { margin: 0.25em 0; border-bottom: 1px solid var(--c99w-border); font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif; font-size: 1.5em; font-weight: normal; line-height: 1.375; }
+.c99-wiki .c99w-heading3, .c99-wiki .c99w-heading4 { margin: 0.25em 0; padding-bottom: 0; font-size: 1.2em; }
+.c99-wiki .c99w-heading4 { font-size: 1em; }
+.c99-wiki .c99w-editsection { margin-left: 1em; font-family: sans-serif; font-size: small; font-weight: normal; line-height: 0; user-select: none; }
+
+/* Infobox */
+.c99-wiki .c99w-infobox {
+    float: right;
+    clear: right;
+    width: 22em;
+    max-width: 420px;
+    margin: 0.5em 0 0.5em 1em;
+    padding: 0.2em;
+    border: 1px solid var(--c99w-border);
+    border-collapse: separate;
+    border-spacing: 3px;
+    background: var(--c99w-box);
+    color: var(--c99w-text);
+    font-size: 88%;
+    line-height: 1.2em;
+}
+.c99-wiki .c99w-infobox th, .c99-wiki .c99w-infobox td { padding: 1px 0; vertical-align: top; text-align: left; }
+.c99-wiki .c99w-ib-title { display: table-caption; padding: 0.2em; font-size: 125%; font-weight: bold; line-height: 1.2em; text-align: center; }
+.c99-wiki .c99w-infobox .c99w-ib-header { background: var(--c99w-ibhead); color: var(--c99w-text); line-height: 1.5em; text-align: center; font-weight: bold; }
+.c99-wiki .c99w-infobox .c99w-ib-label { white-space: nowrap; vertical-align: baseline; font-weight: bold; }
+.c99-wiki .c99w-infobox .c99w-ib-data { vertical-align: baseline; }
+.c99-wiki .c99w-infobox .c99w-ib-data.b, .c99-wiki .c99w-infobox .c99w-ib-data.c { text-align: right; white-space: nowrap; }
+.c99-wiki .c99w-normal { font-weight: normal; }
+.c99-wiki .c99w-infobox .c99w-ib-image { padding: 0.3em 0; text-align: center; }
+.c99-wiki .c99w-kitbox { display: inline-block; padding: 0.4em 0.7em; background: #ffffff; line-height: 0; }
+/* Copero's shirt, the Icon card's: here flat and whole, in the box instead of over the card */
+#copero99-modal .c99-wiki .c99w-kitbox .icard-kit { position: static; display: block; width: 150px; height: 161px; filter: none; -webkit-mask-image: none; mask-image: none; }
+.c99-wiki .c99w-ib-caption { padding-top: 0.2em; line-height: 1.5em; }
+.c99-wiki .c99w-infobox .c99w-ib-below { color: var(--c99w-below); text-align: center; }
+.c99-wiki .c99w-infobox .c99w-medal-head { text-align: center; }
+#copero99-modal .c99-wiki .c99w-toggle { float: right; margin: 0 0 0 0.5em; padding: 0; border: 0; background: none; color: var(--c99w-link); font: inherit; font-size: 95%; font-weight: normal; cursor: pointer; }
+.c99-wiki .c99w-toggle::before { content: '['; color: var(--c99w-text); }
+.c99-wiki .c99w-toggle::after { content: ']'; color: var(--c99w-text); }
+.c99-wiki .c99w-infobox td.c99w-medals { padding: 0; }
+/* The medal table keeps its light colours in dark mode, as on Wikipedia */
+.c99-wiki .c99w-medal-table { width: 100%; border-collapse: separate; border-spacing: 2px; background: #f9f9f9; color: #000000; font-weight: normal; }
+.c99-wiki .c99w-medal-table th, .c99-wiki .c99w-medal-table td { text-align: center; vertical-align: middle; }
+.c99-wiki .c99w-medal-table .c99w-medal-sport { background: #eeeeee; }
+.c99-wiki .c99w-medal-table .c99w-medal-comp { background: #cccccc; }
+.c99-wiki .c99w-medal { display: inline-block; width: 1em; height: 1em; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff4b8, #e0b832 55%, #a9851c); box-shadow: inset 0 0 0 1px #8a6d14; vertical-align: middle; }
+
+/* Statistics tables (Wikipedia's "wikitable"): they scroll on their own, the article never does sideways */
+.c99-wiki .c99w-scroll { max-width: 100%; margin: 1em 0; overflow-x: auto; }
+.c99-wiki .c99w-wikitable { margin: 0; border: 1px solid var(--c99w-border); border-collapse: collapse; background: var(--c99w-box); color: var(--c99w-text); text-align: center; }
+.c99-wiki .c99w-wikitable caption { padding: 0; font-weight: bold; text-align: center; }
+.c99-wiki .c99w-wikitable th, .c99-wiki .c99w-wikitable td { padding: 0.2em 0.4em; border: 1px solid var(--c99w-border); }
+.c99-wiki .c99w-wikitable th { background: var(--c99w-th); color: var(--c99w-text); font-weight: bold; text-align: center; }
+
+/* References, external links, categories */
+.c99-wiki .c99w-references { margin: 0.3em 0 0.5em 3.2em; padding: 0; font-size: 90%; list-style: decimal; }
+.c99-wiki .c99w-references li { margin-bottom: 0.1em; outline: none; }
+.c99-wiki .c99w-references li:target, .c99-wiki .c99w-references li:focus { background: var(--c99w-th); }
+.c99-wiki .c99w-backlink b, .c99-wiki .c99w-backlink sup { font-weight: bold; }
+.c99-wiki .c99w-backlink sup { position: static; font-size: 75%; vertical-align: super; line-height: 1; }
+.c99-wiki .c99w-placeholder { color: var(--c99w-text); }
+/* The "leaves this site" mark after an outside link: a small box with an arrow, drawn here in the link's colour */
+.c99-wiki .c99w-external { padding-right: 1em; background: no-repeat right center / 0.857em auto url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='%2336c' d='M6 1h5v5L9.2 4.2 5.4 8 4 6.6l3.8-3.8zM2 3h3v1.2H2.2v5.6h5.6V7H9v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z'/%3E%3C/svg%3E"); }
+.dark #copero99-modal .c99-wiki .c99w-external { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='%2388a3e8' d='M6 1h5v5L9.2 4.2 5.4 8 4 6.6l3.8-3.8zM2 3h3v1.2H2.2v5.6h5.6V7H9v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z'/%3E%3C/svg%3E"); }
+.c99-wiki .c99w-catlinks { clear: both; margin-top: 1em; padding: 5px; border: 1px solid var(--c99w-border); background: var(--c99w-box); }
+.c99-wiki .c99w-catlinks ul { display: inline; margin: 0; padding: 0; list-style: none; }
+.c99-wiki .c99w-catlinks li { display: inline-block; margin: 0.125em 0; padding: 0 0.5em; border-left: 1px solid var(--c99w-border); line-height: 1.25em; }
+.c99-wiki .c99w-catlinks li:first-child { padding-left: 0.25em; border-left: 0; }
+
+/* Narrower windows: the contents move into the article; then (Wikipedia's mobile width) the infobox stops floating and
+   sits above the opening paragraphs at full width */
+@container (max-width: 899px) {
+    .c99-wiki .c99w-page { grid-template-columns: minmax(0, 1fr); }
+    .c99-wiki .c99w-toc { display: none; }
+    .c99-wiki .c99w-toc-inline { display: block; }
+}
+@container (max-width: 639px) {
+    .c99-wiki .c99w-page { padding: 0 0.9em 1em; }
+    .c99-wiki .c99w-infobox { float: none; width: 100%; max-width: none; margin: 0.5em 0 1em; }
+    .c99-wiki .c99w-tabgroup:last-child { display: none; }
+    /* Seasons like 2026–27 stay on one line: the table scrolls sideways in its box instead */
+    .c99-wiki .c99w-wikitable { white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .c99-wiki * { scroll-behavior: auto; }
+}
